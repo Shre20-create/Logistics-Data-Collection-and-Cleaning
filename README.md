@@ -24,6 +24,79 @@
         ├── 03_feature_importance.png
         └── 04_future_demand_forecast.png
 
+
+# Week 2: Exploratory Data Analysis and Visualization of Logistics Data
+
+## Project Overview
+
+This project focuses on Exploratory Data Analysis (EDA) and visualization of logistics data using Python. The objective is to identify patterns, trends, relationships, and potential operational insights from e-commerce logistics data.
+
+## Dataset
+
+Brazilian E-Commerce Public Dataset by Olist.
+
+The dataset includes:
+- Orders
+- Customers
+- Products
+- Sellers
+- Payments
+- Reviews
+- Freight information
+- Delivery dates
+
+## Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Analysis Performed
+
+1. Dataset exploration and descriptive statistics.
+2. Order status distribution analysis.
+3. Delivery-time distribution analysis.
+4. Freight-cost distribution analysis.
+5. Delivery-time comparison using box plots.
+6. Product price versus freight-cost analysis.
+7. Monthly order trend analysis.
+8. Correlation analysis using heatmaps.
+
+## Key Logistics Metrics
+
+- Average delivery time
+- Late delivery percentage
+- Average freight cost
+- Average order value
+- Monthly order volume
+
+## Visualizations
+
+The project includes histograms, count plots, box plots, scatter plots, line charts, and correlation heatmaps.
+
+## Business Applications
+
+The analysis can support:
+- Delivery performance monitoring.
+- Transportation cost analysis.
+- Demand and capacity planning.
+- Logistics performance improvement.
+- Data-driven operational decisions.
+
+## Project Learning Outcomes
+
+This project helped develop practical skills in Python-based EDA, statistical analysis, data visualization, and business insight generation.
+
+## Dataset Source
+
+Brazilian E-Commerce Public Dataset by Olist – Kaggle.
+
+**Note:** Dataset-specific findings and numerical metrics should be added after executing the notebook and validating the results.
+
+
     
 # Week 3: Predictive Modeling for Demand Forecasting in Logistics
 

@@ -25,6 +25,27 @@
         └── 04_future_demand_forecast.png
 
 
+# Week 1:  Data Collection and Cleaning Strategies in Logistics
+
+This project focuses on data collection, preprocessing, and cleaning using the Brazilian E-Commerce Public Dataset (Olist). The objective is to prepare raw logistics and e-commerce data for reliable analysis and future predictive modeling.
+
+**Key Activities:**
+- Imported and explored logistics datasets using Python.
+- Inspected data structure, columns, and data types.
+- Identified and handled missing values and duplicate records.
+- Standardized column names and date-time formats.
+- Validated data consistency and relationships across datasets.
+- Analyzed order status, delivery duration, and freight costs.
+
+**Tools & Technologies:**
+Python | Pandas | NumPy | Jupyter Notebook
+
+**Dataset:** Brazilian E-Commerce Public Dataset (Olist)
+
+**Learning Outcome:** Developed practical skills in data preprocessing, data quality checks, data cleaning, and preparing structured datasets for exploratory data analysis.
+
+
+
 # Week 2: Exploratory Data Analysis and Visualization of Logistics Data
 
 ## Project Overview

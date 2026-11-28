@@ -208,3 +208,38 @@ This project demonstrates the application of Machine Learning and predictive ana
 - Regional demand forecasting
 - Streamlit forecasting dashboard
 - Model deployment
+
+Week_4_Supply_Chain_Optimization
+
+# Supply Chain Network Optimization Using Python
+
+This project focuses on optimizing a hypothetical logistics supply chain network using Python and Linear Programming. The objective is to minimize total transportation costs while satisfying customer demand, plant supply limitations, route capacity constraints, and delivery-time requirements.
+
+### Key Activities
+- Designed a hypothetical supply chain network with 3 manufacturing plants and 4 distribution centres.
+- Formulated a transportation optimization problem using Linear Programming.
+- Defined decision variables, objective functions, and operational constraints.
+- Implemented the optimization model using SciPy.
+- Calculated optimal shipment quantities across transportation routes.
+- Evaluated transportation costs and average transit times.
+- Performed scenario analysis by reducing Plant B's production capacity.
+- Analyzed cost changes and alternative shipment allocations.
+
+### Technologies Used
+- Python
+- NumPy
+- SciPy
+- Linear Programming
+- Supply Chain Optimization
+- Jupyter Notebook
+
+### Key Results
+- Base-case transportation cost: 5,350 cost units.
+- Disruption-case transportation cost: 5,550 cost units.
+- Base-case average transit time: 2.35 days.
+- Disruption-case average transit time: 2.50 days.
+
+### Learning Outcomes
+Developed practical knowledge of mathematical optimization, logistics network planning, resource allocation, constraint modeling, and scenario-based decision-making.
+
+**Note:** The project uses hypothetical data for educational purposes. Cost values are illustrative, not actual currency.

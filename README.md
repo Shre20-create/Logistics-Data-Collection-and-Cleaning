@@ -242,7 +242,142 @@ Developed practical knowledge of mathematical optimization, logistics network pl
 
 **Note:** The project uses hypothetical data for educational purposes. Cost values are illustrative, not actual currency.
 
-# Week 5 : Logistics-Operations-Simulation-Scenario-Analysis/
+# Week 5 : Logistics-Operations-Simulation-Scenario-Analysis
+# 🚚 Logistics Operations Simulation and Scenario Analysis Using Python
+
+## 📌 Project Overview
+
+This project focuses on developing a Python-based simulation model to analyze logistics operations under different operational conditions.
+
+The project uses Monte Carlo simulation to evaluate how changes in traffic conditions, delivery routes, fleet size, and service time influence logistics performance.
+
+The objective is to identify opportunities for reducing operational costs, improving delivery performance, optimizing fleet utilization, and increasing overall logistics efficiency.
+
+## 🎯 Project Objectives
+
+1. Develop a logistics simulation model using Python.
+2. Simulate different delivery and transportation scenarios.
+3. Analyze delivery delays and on-time delivery performance.
+4. Evaluate fuel consumption and transportation distance.
+5. Compare operational costs across different scenarios.
+6. Identify opportunities for logistics optimization.
+7. Generate statistical summaries and visualizations.
+8. Provide data-driven business recommendations.
+
+## 🏢 Business Problem
+
+Logistics companies face several operational challenges:
+
+- Increasing transportation costs.
+- Inefficient delivery routes.
+- Traffic-related delays.
+- High fuel consumption.
+- Poor vehicle utilization.
+- Delivery scheduling problems.
+
+This project addresses these challenges through simulation and scenario analysis.
+
+## 🛠️ Technologies Used
+
+| Technology | Application |
+|---|---|
+| Python | Simulation development |
+| NumPy | Random number generation |
+| Pandas | Data processing |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Monte Carlo Simulation | Scenario simulation |
+| Statistical Analysis | Performance evaluation |
+
+## 📊 Simulation Parameters
+
+The simulation uses the following assumptions:
+
+| Parameter | Value |
+|---|---:|
+| Daily Customer Orders | 80 |
+| Initial Fleet Size | 10 Vehicles |
+| Expanded Fleet Size | 12 Vehicles |
+| Working Hours | 8 Hours |
+| Average Vehicle Speed | 28 km/hour |
+| Fuel Consumption | 0.12 litres/km |
+| Simulation Iterations | 500 per scenario |
+| Total Scenarios | 5 |
+
+*Note: These are synthetic assumptions for educational simulation purposes, not actual logistics company data.*
+
+## 🔍 Scenario Analysis
+
+Five logistics scenarios are evaluated.
+
+| Scenario | Fleet Size | Strategy |
+|---|---:|---|
+| Scenario 1 | 10 | Baseline Operations |
+| Scenario 2 | 10 | Peak Traffic Conditions |
+| Scenario 3 | 10 | Route Optimization |
+| Scenario 4 | 12 | Fleet Expansion |
+| Scenario 5 | 12 | Integrated Improvement |
+
+### Scenario 1: Baseline Operations
+
+Simulates normal logistics operations with 10 delivery vehicles.
+
+### Scenario 2: Peak Traffic
+
+Evaluates the impact of increased traffic conditions on delivery performance.
+
+### Scenario 3: Route Optimization
+
+Simulates reduced travel distance through improved delivery routing.
+
+### Scenario 4: Fleet Expansion
+
+Evaluates the impact of increasing the delivery fleet from 10 to 12 vehicles.
+
+### Scenario 5: Integrated Improvement
+
+Combines route optimization, fleet expansion, and reduced service time.
+
+## ⚙️ Methodology
+
+The project follows these steps:
+
+1. Define logistics parameters and constraints.
+2. Develop a simulation model.
+3. Introduce random operational variations.
+4. Execute 500 simulation iterations per scenario.
+5. Calculate logistics performance metrics.
+6. Perform statistical analysis.
+7. Compare different scenarios.
+8. Generate visualizations.
+9. Develop business recommendations.
+
+## 📈 Key Performance Indicators (KPIs)
+
+The simulation evaluates:
+
+- Average Transportation Distance.
+- On-Time Delivery Percentage.
+- Number of Late Deliveries.
+- Fuel Consumption.
+- Vehicle Overtime.
+- Operational Cost Index.
+
+## 📊 Data Visualizations
+
+The project generates six visualizations:
+
+1. On-Time Delivery Performance Comparison.
+2. Fuel Consumption Analysis.
+3. Operational Cost Comparison.
+4. Delivery Delay Distribution.
+5. Vehicle Overtime Comparison.
+6. Logistics Performance Correlation Analysis.
+
+## 📁 Project Structure
+
+```text
+Logistics-Operations-Simulation-Scenario-Analysis/
 │
 ├── README.md
 ├── logistics_simulation.py
@@ -262,4 +397,99 @@ Developed practical knowledge of mathematical optimization, logistics network pl
 │   └── correlation_analysis.png
 │
 └── report/
+    └── Week5_Logistics_Simulation_Report.docx
+```
+
+## ▶️ How to Run the Project
+
+### Step 1: Clone Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/Logistics-Operations-Simulation-Scenario-Analysis.git
+```
+
+### Step 2: Navigate to Project
+
+```bash
+cd Logistics-Operations-Simulation-Scenario-Analysis
+```
+
+### Step 3: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Execute Python Code
+
+```bash
+python logistics_simulation.py
+```
+
+### Step 5: Analyze Results
+
+The program generates:
+
+- Simulation results.
+- Scenario comparison.
+- Descriptive statistics.
+- Performance visualizations.
+
+## 💡 Business Recommendations
+
+Based on the simulation framework, the following strategies can be evaluated:
+
+1. Implement route optimization to reduce transportation distance.
+2. Monitor traffic conditions to improve delivery scheduling.
+3. Evaluate fleet expansion based on demand and capacity.
+4. Improve warehouse loading and dispatch processes.
+5. Monitor fuel consumption and vehicle overtime.
+6. Combine operational improvements to increase efficiency.
+
+Actual recommendations should be finalized after reviewing the generated simulation results.
+
+## ⚠️ Limitations
+
+- The simulation uses synthetic operational assumptions.
+- Delivery routes are simplified rather than geographically optimized.
+- Vehicle allocation is assumed to be balanced.
+- The delivery-delay probability is illustrative.
+- The operational cost is an index, not actual currency.
+- Real-world validation would require historical logistics data.
+
+## 🎓 Learning Outcomes
+
+Through this project, I developed practical experience in:
+
+- Python Programming.
+- Monte Carlo Simulation.
+- Scenario Analysis.
+- Statistical Analysis.
+- Data Visualization.
+- Logistics Analytics.
+- Business Decision-Making.
+- Operational Performance Evaluation.
+
+## 👨‍💻 Author
+
+**Shreyas Rastogi**
+
+Data Science and AI | Python | Machine Learning | Data Analytics
+
+## 📌 Project Information
+
+**Project:** Week 5 Task – Simulation and Scenario Analysis for Logistics Operations
+
+**Domain:** Logistics and Supply Chain Analytics
+
+**Project Type:** Simulation and Data Analytics
+
+**Programming Language:** Python
+
+**Status:** Educational project
+
+---
+
+If you find this project useful, feel free to explore the repository.
+
     └── Week5_Logistics_Simulation_Report.docx

@@ -209,9 +209,8 @@ This project demonstrates the application of Machine Learning and predictive ana
 - Streamlit forecasting dashboard
 - Model deployment
 
-Week_4_Supply_Chain_Optimization
 
-# Supply Chain Network Optimization Using Python
+# Week 4 : Supply Chain Network Optimization Using Python
 
 This project focuses on optimizing a hypothetical logistics supply chain network using Python and Linear Programming. The objective is to minimize total transportation costs while satisfying customer demand, plant supply limitations, route capacity constraints, and delivery-time requirements.
 

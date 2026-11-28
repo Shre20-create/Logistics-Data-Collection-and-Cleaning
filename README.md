@@ -493,3 +493,476 @@ Data Science and AI | Python | Machine Learning | Data Analytics
 If you find this project useful, feel free to explore the repository.
 
     └── Week5_Logistics_Simulation_Report.docx
+
+# 🚚 Week 6: Integrated Data Science Project for Logistics Efficiency Improvement
+
+## 📌 Project Overview
+
+This project focuses on developing an end-to-end Data Science solution to improve logistics and supply chain efficiency using Python, Machine Learning, Exploratory Data Analysis (EDA), Predictive Modeling, and Optimization Techniques.
+
+The project uses the Brazilian E-Commerce Public Dataset by Olist to analyze historical logistics operations, identify delivery inefficiencies, forecast future demand, and optimize regional delivery capacity allocation.
+
+The primary objective is to demonstrate how multiple Data Science techniques can be integrated to solve real-world logistics challenges and support data-driven business decisions.
+
+---
+
+## 🎯 Project Objectives
+
+- Perform data cleaning and preprocessing.
+- Integrate multiple logistics-related datasets.
+- Conduct Exploratory Data Analysis (EDA).
+- Analyze customer demand and regional distribution.
+- Identify delivery delays and freight cost patterns.
+- Develop a Machine Learning model for demand forecasting.
+- Evaluate model performance using statistical metrics.
+- Implement logistics capacity optimization using Linear Programming.
+- Generate visualizations and actionable business recommendations.
+
+---
+
+## 🏢 Business Problem
+
+Logistics companies face several operational challenges:
+
+1. Unpredictable customer demand.
+2. Inefficient delivery planning.
+3. High transportation and freight costs.
+4. Regional delivery delays.
+5. Poor resource allocation.
+6. Insufficient delivery capacity.
+7. Inefficient inventory and supply chain planning.
+
+This project addresses these challenges by integrating historical data analysis, demand forecasting, and mathematical optimization.
+
+---
+
+## 📂 Dataset Information
+
+**Dataset:** Brazilian E-Commerce Public Dataset by Olist
+
+**Source:** Kaggle
+
+Dataset Link:
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+The dataset contains approximately 100,000 orders from a Brazilian e-commerce marketplace.
+
+### Datasets Used
+
+| Dataset | Description |
+|---|---|
+| Orders | Order status and timestamps |
+| Order Items | Products, sellers, prices, freight |
+| Customers | Customer location information |
+| Products | Product category and characteristics |
+| Sellers | Seller information and location |
+| Payments | Payment types and transaction values |
+
+---
+
+## 🛠️ Technologies and Libraries
+
+| Technology | Application |
+|---|---|
+| Python | Programming and analysis |
+| Pandas | Data manipulation |
+| NumPy | Numerical computation |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Scikit-learn | Machine Learning |
+| Random Forest | Demand forecasting |
+| SciPy | Mathematical optimization |
+| Linear Programming | Capacity allocation |
+| Google Colab | Development environment |
+
+---
+
+## 🔄 Project Workflow
+
+The project follows an end-to-end Data Science workflow:
+
+```text
+Raw Dataset
+     |
+     ▼
+Data Acquisition
+     |
+     ▼
+Data Cleaning & Preprocessing
+     |
+     ▼
+Data Integration
+     |
+     ▼
+Exploratory Data Analysis
+     |
+     ▼
+Feature Engineering
+     |
+     ▼
+Demand Forecasting
+     |
+     ▼
+Model Evaluation
+     |
+     ▼
+Future Demand Prediction
+     |
+     ▼
+Logistics Optimization
+     |
+     ▼
+Business Insights
+     |
+     ▼
+Final Recommendations
+```
+
+---
+
+## 🧹 1. Data Cleaning and Preprocessing
+
+The first stage focuses on preparing the raw datasets for analysis.
+
+### Activities Performed
+
+- Loaded multiple CSV datasets.
+- Identified missing values.
+- Removed duplicate records.
+- Converted timestamp columns into datetime format.
+- Handled incomplete delivery records.
+- Filtered invalid delivery timestamps.
+- Merged orders, customers, products, sellers, and order items.
+- Created an order-level analytical dataset.
+- Calculated delivery duration and delivery delays.
+
+### Key Features Created
+
+| Feature | Description |
+|---|---|
+| Delivery Days | Actual delivery duration |
+| Delivery Delay Days | Difference between actual and estimated delivery |
+| Is Delayed | Delivery delay indicator |
+| Freight Value | Shipping cost |
+| Total Items | Number of items per order |
+| Customer State | Customer's geographical region |
+
+---
+
+## 📊 2. Exploratory Data Analysis (EDA)
+
+EDA is performed to understand historical logistics performance and identify operational inefficiencies.
+
+### Analysis Performed
+
+1. Daily order demand analysis.
+2. Monthly demand trends.
+3. Regional demand distribution.
+4. Delivery delay analysis.
+5. Freight cost distribution.
+6. Regional delivery performance.
+7. Average delivery time analysis.
+
+### Key Questions
+
+- Which regions generate the highest demand?
+- How does customer demand change over time?
+- What percentage of orders experience delivery delays?
+- Which regions have higher average freight costs?
+- What are the major patterns in delivery performance?
+
+---
+
+## 🤖 3. Predictive Modeling – Demand Forecasting
+
+A Machine Learning model is developed to forecast future daily logistics demand.
+
+### Selected Algorithm
+
+Random Forest Regressor.
+
+### Features Used
+
+- Day
+- Month
+- Day of Week
+- Day of Year
+- Lag 1
+- Lag 7
+- Lag 14
+- Lag 28
+- Rolling Mean 7
+- Rolling Mean 28
+
+### Model Development
+
+- Feature engineering.
+- Chronological training and testing split.
+- Model training.
+- Demand prediction.
+- Comparison against a seasonal-naive baseline.
+
+### Model Evaluation Metrics
+
+| Metric | Purpose |
+|---|---|
+| MAE | Mean Absolute Error |
+| RMSE | Root Mean Squared Error |
+| MAPE | Mean Absolute Percentage Error |
+| WAPE | Weighted Absolute Percentage Error |
+| R² Score | Model explanatory performance |
+
+The model is evaluated using historical data that occurs after the training period.
+
+---
+
+## 🔮 4. Future Demand Forecasting
+
+The trained model predicts logistics demand for the next seven days.
+
+The forecasting process uses historical demand patterns and recursively updates lag and rolling-average features.
+
+### Expected Output
+
+- Forecast date.
+- Predicted daily orders.
+- Total predicted demand.
+
+The forecast can support logistics capacity planning and resource allocation.
+
+---
+
+## ⚙️ 5. Logistics Optimization
+
+Linear Programming is implemented using SciPy's `linprog` function.
+
+### Optimization Objective
+
+Minimize estimated logistics allocation costs while accounting for unmet regional demand.
+
+### Decision Variables
+
+- Regional delivery capacity allocation.
+- Unmet regional demand.
+
+### Constraints
+
+- Regional allocation cannot exceed forecast demand.
+- Total allocated capacity cannot exceed available capacity.
+- Allocations and unmet demand must be non-negative.
+- Allocated capacity plus unmet demand must equal regional demand.
+
+### Optimization Inputs
+
+- Forecast demand.
+- Historical regional demand shares.
+- Average regional freight cost.
+- Assumed total delivery capacity.
+- Shortage penalty.
+
+### Expected Outputs
+
+- Regional forecast demand.
+- Optimized capacity allocation.
+- Unmet demand.
+- Regional fulfillment percentage.
+- Minimum estimated objective cost.
+
+**Note:** This is a capacity allocation optimization model, not a geographic vehicle-routing model. Freight value is used as an illustrative cost proxy.
+
+---
+
+## 📈 6. Data Visualizations
+
+The project generates visualizations to communicate findings and operational performance.
+
+| No. | Visualization | Purpose |
+|---|---|---|
+| 1 | Daily Demand | Analyze daily order trends |
+| 2 | Monthly Demand | Understand seasonal demand patterns |
+| 3 | Delivery Delay | Identify delivery inefficiencies |
+| 4 | Regional Demand | Compare demand across states |
+| 5 | Freight Cost | Analyze shipping cost distribution |
+| 6 | Actual vs Predicted | Evaluate forecasting performance |
+| 7 | Feature Importance | Understand influential features |
+| 8 | Optimization Comparison | Compare demand and allocated capacity |
+| 9 | Unmet Demand | Identify regional capacity shortages |
+
+---
+
+## 📁 Project Structure
+
+```text
+Week-6-Integrated-Logistics-Data-Science/
+│
+├── README.md
+├── requirements.txt
+│
+├── data/
+│   └── dataset_information.md
+│
+├── notebooks/
+│   └── Week6_Logistics_Analysis.ipynb
+│
+├── src/
+│   ├── data_cleaning.py
+│   ├── eda.py
+│   ├── demand_forecasting.py
+│   └── optimization.py
+│
+├── outputs/
+│   ├── cleaned_logistics_data.csv
+│   ├── daily_demand.csv
+│   ├── monthly_demand.csv
+│   ├── model_results.csv
+│   ├── model_comparison.csv
+│   ├── forecast_results.csv
+│   ├── optimization_results.csv
+│   ├── regional_performance.csv
+│   ├── feature_importance.csv
+│   ├── final_project_summary.csv
+│   │
+│   └── visualizations/
+│       ├── daily_demand.png
+│       ├── monthly_demand.png
+│       ├── delivery_delay.png
+│       ├── regional_demand.png
+│       ├── freight_cost.png
+│       ├── actual_vs_predicted.png
+│       ├── feature_importance.png
+│       ├── optimization_comparison.png
+│       └── unmet_demand.png
+│
+└── report/
+    └── Week6_Final_Project_Report.docx
+```
+
+---
+
+## 💻 Installation and Execution
+
+### Step 1: Clone Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/Week-6-Integrated-Logistics-Data-Science.git
+```
+
+### Step 2: Navigate to Project
+
+```bash
+cd Week-6-Integrated-Logistics-Data-Science
+```
+
+### Step 3: Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Step 4: Download Dataset
+
+Download the Olist dataset from Kaggle.
+
+Extract the CSV files into the `data/` directory.
+
+### Step 5: Execute Project
+
+Open the Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Run the notebook cells sequentially.
+
+---
+
+## 📦 Requirements
+
+```text
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+openpyxl
+python-docx
+jupyter
+```
+
+---
+
+## 💡 Business Recommendations
+
+The project aims to support the following logistics improvement strategies:
+
+1. Use demand forecasting to improve delivery capacity planning.
+2. Allocate delivery resources according to regional demand.
+3. Monitor regions with consistently high delivery delays.
+4. Analyze freight costs to identify expensive delivery regions.
+5. Identify regional capacity shortages before they affect operations.
+6. Improve logistics planning through historical demand analysis.
+7. Use predictive analytics to support operational decision-making.
+
+Final recommendations should be based on the actual model and optimization outputs.
+
+---
+
+## ⚠️ Project Limitations
+
+- The dataset contains historical e-commerce transactions rather than live logistics operations.
+- The demand model forecasts overall daily order volume.
+- Regional demand allocation assumes historical regional demand shares remain representative.
+- Freight value is used as a proxy for regional delivery cost.
+- Available delivery capacity is an illustrative assumption.
+- The optimization model does not include actual vehicle GPS coordinates, road networks, or route distances.
+- Model performance must be validated before real-world deployment.
+
+---
+
+## 🎓 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- End-to-End Data Science.
+- Data Cleaning and Preprocessing.
+- Exploratory Data Analysis.
+- Feature Engineering.
+- Machine Learning.
+- Random Forest Regression.
+- Time-Series Demand Forecasting.
+- Model Evaluation.
+- Linear Programming.
+- Logistics Optimization.
+- Statistical Analysis.
+- Data Visualization.
+- Business Decision-Making.
+
+---
+
+## 👨‍💻 Author
+
+**Shreyas Rastogi**
+
+Aspiring Data Scientist | Data Analytics | Machine Learning | Python | AI
+
+---
+
+## 📌 Project Information
+
+**Assignment:** Week 6 – Integrated Data Science Project for Logistics Efficiency Improvement
+
+**Domain:** Logistics and Supply Chain Analytics
+
+**Project Type:** End-to-End Data Science
+
+**Programming Language:** Python
+
+**Dataset:** Brazilian E-Commerce Public Dataset by Olist
+
+**Status:** Educational Project
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository and share your feedback.

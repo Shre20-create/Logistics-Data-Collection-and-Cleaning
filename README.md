@@ -237,8 +237,29 @@ This project focuses on optimizing a hypothetical logistics supply chain network
 - Disruption-case transportation cost: 5,550 cost units.
 - Base-case average transit time: 2.35 days.
 - Disruption-case average transit time: 2.50 days.
-
 ### Learning Outcomes
 Developed practical knowledge of mathematical optimization, logistics network planning, resource allocation, constraint modeling, and scenario-based decision-making.
 
 **Note:** The project uses hypothetical data for educational purposes. Cost values are illustrative, not actual currency.
+
+# Week 5 : Logistics-Operations-Simulation-Scenario-Analysis/
+│
+├── README.md
+├── logistics_simulation.py
+├── requirements.txt
+│
+├── data/
+│   ├── simulation_results.csv
+│   ├── scenario_analysis.csv
+│   └── descriptive_statistics.csv
+│
+├── visualizations/
+│   ├── on_time_delivery.png
+│   ├── fuel_consumption.png
+│   ├── operational_cost.png
+│   ├── delivery_delays.png
+│   ├── vehicle_overtime.png
+│   └── correlation_analysis.png
+│
+└── report/
+    └── Week5_Logistics_Simulation_Report.docx

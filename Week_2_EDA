@@ -1,0 +1,21 @@
+Logistics-Data-Collection-and-Cleaning/
+│
+├── README.md
+│
+├── Week_1_Data_Collection_Cleaning/
+│   ├── Week_1_Report.pdf
+│   └── Week_1_Notebook.ipynb
+│
+└── Week_2_EDA/
+    ├── Week_2_EDA_Report.pdf
+    ├── Logistics_EDA.ipynb
+    ├── requirements.txt
+    │
+    └── visualizations/
+        ├── 01_order_status.png
+        ├── 02_delivery_time.png
+        ├── 03_freight_distribution.png
+        ├── 04_delivery_boxplot.png
+        ├── 05_price_freight_scatter.png
+        ├── 06_monthly_orders.png
+        └── 07_correlation_heatmap.png
